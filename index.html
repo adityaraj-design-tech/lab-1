@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="University Bulletin and Student Activity Management Portal for upcoming events, campus activities, announcements, and registrations.">
+    <meta name="author" content="University Student Activities Portal">
+    <title>UNIVERSITY BULLETIN PORTAL</title>
+</head>
+<body>
+    <header>
+        <h1>Student Activity Management Portal</h1>
+        <nav aria-label="Primary Navigation">
+            <ul>
+                <li>
+                    <a href="#events">Upcoming Events</a>
+                </li>
+                <li>
+                    <a href="#activities">University Activities</a>
+                </li>
+                <li>
+                    <a href="#announcement">Announcements</a>
+                </li>
+                <li>
+                    <a href="#form">Registration Form</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="events">
+            <h2>Upcoming Events</h2>
+
+            <article>
+                <h3>SAMAYK</h3>
+                <ul>
+                    <li>Date &amp; Time: 29th, 30th &amp; 31st Nov, 2026 (6:00 pm)</li>
+                    <li>Technical Fest</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>SURBHI</h3>
+                <ul>
+                    <li>Date &amp; Time: 2nd &amp; 3rd Feb, 2027 (5:30 pm)</li>
+                    <li>Cultural Fest</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="activities">
+            <h2>University Activities</h2>
+
+            <article>
+                <h3>Robothon</h3>
+                <ul>
+                    <li>Date &amp; Time: 11th &amp; 12th Jan, 2027 (5:30 pm to 7:00 am)</li>
+                    <li>Build a Rover With Real Life Application</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>DSA-Hackathon</h3>
+                <ul>
+                    <li>Date &amp; Time: 2nd &amp; 3rd Feb, 2027 (5:30 pm to 7:00 am)</li>
+                    <li>Real life problem solving Java DSA-Algorithm</li>
+                </ul>
+            </article>
+        </section>
+
+        <aside id="announcement">
+            <h2>Announcements</h2>
+            <p>Registration closes before 2 days of events</p>
+        </aside>
+
+        <section id="form">
+            <h2>Event Registration Form</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Register Yourself</legend>
+
+                    <label for="name">Student Name:</label>
+                    <input type="text" id="name" name="studentName" required>
+                    <br>
+
+                    <label for="id">Student ID:</label>
+                    <input type="text" id="id" name="studentId" required>
+                    <br>
+
+                    <label for="email">Student E-mail:</label>
+                    <input type="email" id="email" name="studentEmail" required>
+                    <br>
+
+                    <label for="event">Select Event:</label>
+                    <select id="event" name="selectedEvent" required>
+                        <option value="">Choose an event</option>
+                        <option value="samayk">SAMAYK</option>
+                        <option value="surbhi">SURBHI</option>
+                        <option value="robothon">Robothon</option>
+                        <option value="hackathon">DSA-Hackathon</option>
+                    </select>
+                    <br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Year of Student:</legend>
+                    <input type="radio" id="year1" name="studentYear" value="1st Year" required>
+                    <label for="year1">1st Year</label>
+
+                    <input type="radio" id="year2" name="studentYear" value="2nd Year">
+                    <label for="year2">2nd Year</label>
+
+                    <input type="radio" id="year3" name="studentYear" value="3rd Year">
+                    <label for="year3">3rd Year</label>
+
+                    <input type="radio" id="year4" name="studentYear" value="4th Year">
+                    <label for="year4">4th Year</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Areas of Interest:</legend>
+                    <input type="checkbox" id="interest-robotics" name="interests" value="Robotics">
+                    <label for="interest-robotics">Robotics &amp; Hardware</label>
+
+                    <input type="checkbox" id="interest-dsa" name="interests" value="DSA">
+                    <label for="interest-dsa">DSA &amp; Programming</label>
+
+                    <input type="checkbox" id="interest-cultural" name="interests" value="Cultural">
+                    <label for="interest-cultural">Cultural &amp; Events</label>
+                </fieldset>
+
+                <label for="remarks">Additional Notes / Requirements:</label>
+                <br>
+                <textarea id="remarks" name="remarks" rows="4" cols="40"></textarea>
+                <br>
+
+                <button type="submit">Submit Registration</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; University Student Activities Portal</p>
+    </footer>
+</body>
+</html>
